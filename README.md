@@ -237,7 +237,7 @@ results = run_all(model, "Genetics", {"Asthma": "Yes", "Smoking": "Yes"})
 ### Key Findings
 
 - **Exact methods** (VE, BP) yield identical posterior probabilities and run in milliseconds on this 7-node network.
-- **Likelihood Weighting** achieves MAE ≈ 0.002 at 10,000 samples, consistent with the theoretical **1/√n** convergence bound.
+- **Likelihood Weighting** achieves MAE ≈ 0.002 at 10,000 samples (synthetically generated), consistent with the theoretical **1/√n** convergence bound.
 - **Explaining Away**: When `Asthma=Yes` is observed alongside `Smoking=Yes`, the inferred probability of `Genetics=Risky` drops — a textbook intercausal interaction correctly captured by the BN.
 - **High-risk scenario**: `Asthma=Yes` + `Bronchitis=Yes` → `P(Dyspnea=Yes) > 66%`
 
